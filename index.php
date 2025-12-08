@@ -4,7 +4,7 @@ require "tambah.php";
 $datas = query("SELECT * FROM bukutamu");
 
     if(isset($_POST["submit"])){
-      
+    
         if(kirimPesan($_POST) > 0){
             echo "<script>
                 alert('Pesan berhasil dikirim')
@@ -17,7 +17,7 @@ $datas = query("SELECT * FROM bukutamu");
                 </script>";
         }
         
-       };
+    };
 
 ?>
 <!DOCTYPE html>
