@@ -1,7 +1,7 @@
 <?php
 require "tambah.php";
 
-$datas = query("SELECT * FROM bukutamu");
+$datas = query("SELECT * FROM bukutamu ORDER BY id DESC");
 
     if(isset($_POST["submit"])){
     
