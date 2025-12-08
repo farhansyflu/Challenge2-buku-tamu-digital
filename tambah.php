@@ -1,5 +1,5 @@
 <?php
-$db = mysqli_connect("localhost", "root", "","phpdasar");
+$db = mysqli_connect("localhost", "root", "","bukutamufarhan", 3308);
 
 function kirimPesan($data){
     global $db;
